@@ -1,101 +1,102 @@
-# Python_codes
+# Python Codes
 
-> Some fun python projects or codes
+> A curated collection of Python mini-projects, utilities, and learning scripts — clean, simple, and beginner-friendly.
 
-## Table of Contents
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.8%2B-blue.svg" />
+  <img src="https://img.shields.io/badge/Status-Active-success.svg" />
+  <img src="https://img.shields.io/badge/License-MIT-green.svg" />
+  <img src="https://img.shields.io/github/repo-size/Abhik-code/Python_codes" />
+  <img src="https://img.shields.io/github/last-commit/Abhik-code/Python_codes" />
+</p>
 
-- [About](#about)
-- [Repository Structure](#repository-structure)
-- [Installation](#installation)
-- [Usage](#usage)
-- [Examples](#examples)
-- [Contributing](#contributing)
-- [Testing](#testing)
-- [License](#license)
-- [Contact](#contact)
-- [Acknowledgements](#acknowledgements)
+## 📌 Table of Contents
+- About
+- Repository Structure
+- Features
+- Installation
+- Usage
+- Examples
+- Contributing
+- Testing
+- License
+- Contact
 
-## About
+## 🚀 About
+This repository contains a wide range of Python projects designed for learning, experimentation, and sharpening coding skills.  
+Each project is isolated into its own directory with clear instructions and minimal setup.
 
-This repository contains small, self-contained Python projects and helpful code snippets created for learning, experimentation, and fun. The code is organized by project and includes README or comments describing how to run each example.
+Languages Used: Python (100%)
 
-Languages: Python (100%)
+## 📁 Repository Structure
+projects/               – individual project folders  
+  project_name/  
+    README.md           – instructions  
+    main.py  
+    requirements.txt    – optional  
+scripts/                – lightweight standalone scripts  
+notebooks/              – Jupyter notebooks  
+README.md               – main documentation  
 
-## Repository Structure
+## ⭐ Features
+- Beginner-friendly structure  
+- Clean, modular project layout  
+- Ready-to-run scripts  
+- Optional requirements per project  
+- Open for contributions  
+- Lightweight & easy to clone  
 
-Typical layout:
-
-- projects/           # individual projects (each in its own folder)
-  - project_name/
-    - README.md        # project-specific instructions
-    - main.py
-    - requirements.txt # optional
-- scripts/            # small utility scripts
-- notebooks/          # Jupyter notebooks (if any)
-- README.md           # this file
-
-## Installation
-
-1. Clone the repository:
-
+## 🛠 Installation
+1. Clone the repository:  
    git clone https://github.com/Abhik-code/Python_codes.git
 
-2. Enter the project folder you want to run. Many projects include a requirements.txt. Create a virtual environment and install dependencies if present:
-
+2. Enter the project you want to run and create a virtual environment:  
    python -m venv .venv
-   source .venv/bin/activate  # macOS / Linux
-   .venv\Scripts\activate     # Windows (PowerShell)
 
+   macOS/Linux:  
+   source .venv/bin/activate  
+   Windows (PowerShell):  
+   .venv\Scripts\activate
+
+3. Install dependencies (if required):  
    pip install -r projects/project_name/requirements.txt
 
-## Usage
+## ▶️ Usage
+Most projects follow a simple pattern:
 
-Each project has its own instructions in its folder. Common patterns:
+Run a script:  
+python projects/project_name/main.py
 
-- Run a script:
+Open a notebook:  
+jupyter notebook notebooks/example.ipynb
 
-  python projects/project_name/main.py
+## 📂 Examples
+- projects/calculator – CLI calculator  
+- projects/web-scraper – basic scraping scripts  
+- projects/data-visualization – chart + plotting demos  
 
-- Run a notebook (if available):
+More examples will be added as the repository grows.
 
-  jupyter notebook notebooks/example.ipynb
+## 🤝 Contributing
+Contributions are welcome!
 
-## Examples
+1. Fork the repository  
+2. Create a new branch:  
+   git checkout -b feature/my-feature  
+3. Add your project or improvements  
+4. Commit & push  
+5. Open a Pull Request
 
-- projects/calculator/ - simple CLI calculator
-- projects/web-scraper/ - basic web scraping examples
-- projects/data-visualization/ - small scripts that produce charts
+## 🧪 Testing
+Install pytest and run:  
+pip install pytest  
+pytest
 
-(If these folders don't yet exist, use the examples above as templates for adding projects.)
+## 📜 License
+This project is licensed under the MIT License. View the LICENSE file for details.
 
-## Contributing
-
-Contributions are welcome! Suggested workflow:
-
-1. Fork the repository.
-2. Create a branch for your feature or fix: git checkout -b feature/my-feature
-3. Add your project or improvements, including a README describing how to run it.
-4. Commit and push, then open a pull request describing your changes.
-
-Please keep projects small, well-documented, and include dependency listings when applicable.
-
-## Testing
-
-If a project includes tests, follow its README. For general Python testing:
-
-- Use pytest for unit tests:
-
-  pip install pytest
-  pytest
-
-## License
-
-This repository is licensed under the MIT License - see the LICENSE file for details.
-
-## Contact
-
-Maintainer: Abhik-code
-
-## Acknowledgements
+## 📧 Contact
+Maintainer: **Abhik-code**  
+GitHub: https://github.com/Abhik-code
 
 - Inspiration from community examples, tutorials, and personal projects.
