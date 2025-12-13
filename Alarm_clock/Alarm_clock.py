@@ -3,7 +3,6 @@ import datetime
 import winsound
 import threading
 
-sound_alarm = "my_music.mp3"
 
 def snooze(target_time):
     print("Snoozing for 5 minutes...")
